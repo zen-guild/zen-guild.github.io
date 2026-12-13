@@ -20,7 +20,7 @@ function Home() {
         '6-0 Mezway',
         '5 Mez City Split',
         '5 Mez Veil Split',
-        'Nextway',
+        'Zenway',
         '6-0 Rojway',
     ];
 
@@ -33,10 +33,10 @@ function Home() {
 
     const resources = [
         {
-            title: translate({ id: 'home.resource.nextDiscord.title', message: 'Next Discord' }),
-            description: translate({ id: 'home.resource.nextDiscord.description', message: 'Guild runs and Next community.' }),
+            title: translate({ id: 'home.resource.zenDiscord.title', message: 'Zen Discord' }),
+            description: translate({ id: 'home.resource.zenDiscord.description', message: 'Guild runs and Zen community.' }),
             href: 'https://discord.gg/EZm8W3t5AZ',
-            label: translate({ id: 'home.resource.nextDiscord.cta', message: 'Join Next' }),
+            label: translate({ id: 'home.resource.zenDiscord.cta', message: 'Join Zen' }),
             icon: <DiscordIcon />,
         },
         {
@@ -70,7 +70,7 @@ function Home() {
                     <p className={styles.kicker}>
                         <Translate id="home.hero.kicker">Welcome to</Translate>
                     </p>
-                    <img className={styles.heroLogo} src="/img/logo-wide.png" alt="Next" />
+                    <span className={`zen-wordmark ${styles.heroLogo}`}>Zen</span>
                     <h1>
                         <Translate id="home.hero.title">DoA speed clear tactics</Translate>
                     </h1>
@@ -88,7 +88,7 @@ function Home() {
                             <Translate id="home.advanced.badge">Advanced tactics</Translate>
                         </span>
                         <h2>
-                            <Translate id="home.advanced.title">Next Guild</Translate>
+                            <Translate id="home.advanced.title">Zen Guild</Translate>
                         </h2>
                         <p className={styles.pathSubtitle}>
                             <Translate id="home.advanced.subtitle">Optimization and performance</Translate>
@@ -102,7 +102,7 @@ function Home() {
                             ))}
                         </ul>
                         <span className={styles.pathAction}>
-                            <Translate id="home.advanced.cta">Open Next tactics</Translate>
+                            <Translate id="home.advanced.cta">Open Zen tactics</Translate>
                         </span>
                     </Link>
 

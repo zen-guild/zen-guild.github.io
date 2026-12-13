@@ -326,10 +326,10 @@
     "message": "1 élément|{count} éléments",
     "description": "The default description for a category card in the generated index about how many items this category includes"
   },
-  "home.discord.next.label": {
-    "message": "Next Discord"
+  "home.discord.zen.label": {
+    "message": "Zen Discord"
   },
-  "home.discord.next.description": {
+  "home.discord.zen.description": {
     "message": "Runs de guilde et communauté"
   },
   "home.discord.international.label": {
@@ -366,7 +366,7 @@
     "message": "Tactiques avancées"
   },
   "home.advanced.title": {
-    "message": "Next Guild"
+    "message": "Zen Guild"
   },
   "home.advanced.subtitle": {
     "message": "Optimisation et performance"
@@ -375,7 +375,7 @@
     "message": "Tactiques avancées et optimisations pour des runs de guilde pratiques et efficaces."
   },
   "home.advanced.cta": {
-    "message": "Accéder aux tactiques Next"
+    "message": "Accéder aux tactiques Zen"
   },
   "home.teach.badge": {
     "message": "Apprendre et débuter"
@@ -413,14 +413,14 @@
   "home.resource.discord.cta": {
     "message": "Rejoindre Discord"
   },
-  "home.resource.nextDiscord.title": {
-    "message": "Next Discord"
+  "home.resource.zenDiscord.title": {
+    "message": "Zen Discord"
   },
-  "home.resource.nextDiscord.description": {
-    "message": "Runs de guilde et communauté Next."
+  "home.resource.zenDiscord.description": {
+    "message": "Runs de guilde et communauté Zen."
   },
-  "home.resource.nextDiscord.cta": {
-    "message": "Rejoindre Next"
+  "home.resource.zenDiscord.cta": {
+    "message": "Rejoindre Zen"
   },
   "home.resource.internationalTeach.title": {
     "message": "Discord teach inter"
@@ -501,16 +501,16 @@
     "message": "Introduit un dervish IAU pour des spikes plus rapides, du 360/cave on spawn et des runs en 15-16 min."
   },
   "about.meta.title": {
-    "message": "A propos de Next"
+    "message": "A propos de Zen"
   },
   "about.meta.description": {
-    "message": "Next est une guilde internationale de speed clear DoA."
+    "message": "Zen est une guilde internationale de speed clear DoA."
   },
   "about.title": {
     "message": "A propos de la guilde"
   },
   "about.lead": {
-    "message": "Next est une guilde internationale de DoA SC avec pas mal de frenchies."
+    "message": "Zen est une guilde internationale de DoA SC avec pas mal de frenchies."
   },
   "about.schedule": {
     "message": "Nous jouons principalement en DoA 6-0, et les runs sont generalement formes vers 20:30 CET."
@@ -526,9 +526,6 @@
   },
   "about.recruitmentGuidelines.french": {
     "message": "Le coeur de la guilde est compose de joueurs francais, donc apprécier l'accent francais est indispensable."
-  },
-  "about.cape.alt": {
-    "message": "Cape de la guilde Next"
   },
   "about.roster.aria": {
     "message": "Roster de la guilde"

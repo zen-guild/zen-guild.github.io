@@ -8,9 +8,9 @@ const localeRedirectPath = require.resolve('./src/clientModules/localeRedirect')
 
 /** @type {import('@docusaurus/types').Config} */
 const config = {
-    title: 'Next',
+    title: 'Zen',
     tagline: 'Speed clear tactics, builds, and community resources',
-    url: 'https://next-guild.github.io',
+    url: 'https://zen-guild.github.io',
     baseUrl: '/',
     i18n: {
         defaultLocale: 'en',
@@ -36,20 +36,12 @@ const config = {
                 fetchpriority: 'high',
             },
         },
-        {
-            tagName: 'link',
-            attributes: {
-                rel: 'preload',
-                href: '/img/logo-small.png',
-                as: 'image',
-            },
-        },
     ],
     onBrokenLinks: 'warn',
     onBrokenMarkdownLinks: 'warn',
-    favicon: 'img/logo-small.png',
-    organizationName: 'next-guild',
-    projectName: 'next-guild.github.io',
+    favicon: 'img/zen-icon.png',
+    organizationName: 'zen-guild',
+    projectName: 'zen-guild.github.io',
     presets: [
         [
             '@docusaurus/preset-classic',
@@ -57,7 +49,7 @@ const config = {
                 docs: {
                     sidebarPath: require.resolve('./sidebars.js'),
                     routeBasePath: 'tactics',
-                    editUrl: 'https://github.com/next-guild/next-guild.github.io/tree/main/',
+                    editUrl: 'https://github.com/zen-guild/zen-guild.github.io/tree/main/',
                     remarkPlugins: [[remarkGwbbcode, { cacheKey: fs.statSync(remarkGwbbcodePath).mtimeMs }]],
                 },
                 theme: {
@@ -81,7 +73,7 @@ const config = {
         },
     ],
     themeConfig: {
-        image: 'img/next-banner-v2.png',
+        image: 'img/zen-banner.png',
         docs: {
             sidebar: {
                 autoCollapseCategories: true,
@@ -93,10 +85,7 @@ const config = {
             respectPrefersColorScheme: false,
         },
         navbar: {
-            logo: {
-                alt: 'Guild logo',
-                src: 'img/logo-wide.png',
-            },
+            title: 'Zen',
             items: [
                 {
                     type: 'search',
@@ -125,7 +114,7 @@ const config = {
         },
         footer: {
             style: 'dark',
-            copyright: `© ${new Date().getFullYear()} Next Guild`,
+            copyright: `© ${new Date().getFullYear()} Zen Guild`,
         },
         prism: {
             theme: lightCodeTheme,

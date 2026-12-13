@@ -63,6 +63,21 @@ body.home-page .main-wrapper {
     box-shadow: none;
 }
 
+.zen-wordmark,
+.navbar__title {
+    color: #f7e8ff;
+    font-family: Georgia, serif;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    line-height: 1;
+    text-shadow: 0 0 24px rgba(177, 82, 255, 0.5);
+    text-transform: uppercase;
+}
+
+.navbar__title {
+    font-size: 1.65rem;
+}
+
 .navbar__inner {
     background: transparent;
 }

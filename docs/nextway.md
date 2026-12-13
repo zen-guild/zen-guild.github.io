@@ -1,13 +1,13 @@
 ---
 id: nextway
 slug: nextway
-title: Nextway
-sidebar_label: Nextway
+title: Zenway
+sidebar_label: Zenway
 ---
 
-# Nextway
+# Zenway
 
-Nextway is a 6-0 variant built around a [Vow of Strength] IAU, a [Mark of Pain] ritualist, and a Caller; it replaces UA and VoR. It has a standard route, plus City Split and Veil Split variants.
+Zenway is a 6-0 variant built around a [Vow of Strength] IAU, a [Mark of Pain] ritualist, and a Caller; it replaces UA and VoR. It has a standard route, plus City Split and Veil Split variants.
 
 ## Roles
 
@@ -44,7 +44,7 @@ Nextway is a 6-0 variant built around a [Vow of Strength] IAU, a [Mark of Pain] 
 
 The monk-trench groups remain alive, so use the moved 6-0 spike spot below to avoid taking their aggro.
 
-![Nextway 6-0 spike spot](/img/nextway/6-0-spot.png)
+![Zenway 6-0 spike spot](/img/nextway/6-0-spot.png)
 
 _Moved 6-0 spike spot, clear of the remaining monk-trench groups._
 

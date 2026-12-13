@@ -22,22 +22,22 @@ function MemberList({ title, members }) {
 export default function About() {
     return (
         <Layout
-            title={translate({ id: 'about.meta.title', message: 'About Next' })}
+            title={translate({ id: 'about.meta.title', message: 'About Zen' })}
             description={translate({
                 id: 'about.meta.description',
-                message: "Next is an international DoA speed clear guild.",
+                message: "Zen is an international DoA speed clear guild.",
             })}
         >
             <main className={styles.page}>
                 <section className={styles.hero}>
                     <div className={styles.copy}>
-                        <p className={styles.eyebrow}>Next</p>
+                        <p className={styles.eyebrow}>Zen</p>
                         <h1>
                             <Translate id="about.title">About the guild</Translate>
                         </h1>
                         <p className={styles.lead}>
                             <Translate id="about.lead">
-                                Next is an international DoA SC guild with lots of frenchies.
+                                Zen is an international DoA SC guild with lots of frenchies.
                             </Translate>
                         </p>
                         <div className={styles.notes}>
@@ -70,9 +70,9 @@ export default function About() {
                             </div>
                         </div>
                     </div>
-                    <figure className={styles.capeFrame}>
-                        <img src="/img/next-cape.png" alt={translate({ id: 'about.cape.alt', message: 'Next guild cape' })} />
-                    </figure>
+                    <div className={styles.wordmarkFrame} aria-hidden="true">
+                        <span className="zen-wordmark">Zen</span>
+                    </div>
                 </section>
 
                 <section className={styles.roster} aria-label={translate({ id: 'about.roster.aria', message: 'Guild roster' })}>

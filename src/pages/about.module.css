@@ -79,8 +79,10 @@
     color: #d4c3ff;
 }
 
-.capeFrame {
-    margin: 0;
+.wordmarkFrame {
+    display: grid;
+    min-height: 15rem;
+    place-items: center;
     padding: 24px;
     border: 1px solid rgba(255, 255, 255, 0.1);
     border-radius: 8px;
@@ -88,10 +90,8 @@
     box-shadow: 0 22px 60px rgba(47, 0, 79, 0.22);
 }
 
-.capeFrame img {
-    display: block;
-    width: 100%;
-    height: auto;
+.wordmarkFrame span {
+    font-size: clamp(3rem, 8vw, 5rem);
 }
 
 .roster {
@@ -136,7 +136,7 @@
         grid-template-columns: 1fr;
     }
 
-    .capeFrame {
+    .wordmarkFrame {
         width: min(18rem, 100%);
         justify-self: center;
     }

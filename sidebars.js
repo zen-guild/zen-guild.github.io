@@ -76,7 +76,7 @@ module.exports = {
                 '5-mesmers-veil-split',
                 {
                     type: 'category',
-                    label: 'Nextway',
+                    label: 'Zenway',
                     link: { type: 'doc', id: 'nextway' },
                     items: [
                         'nextway-iau',
