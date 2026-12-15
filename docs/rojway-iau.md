@@ -5,7 +5,7 @@ title: IAU
 ---
 # IAU
 
-Smiting spiker who always handles off-damage and kills the IAU tendril pair.
+Your role is off-damage throughout the run, including on wide balls.
 
 ## Build
 
@@ -14,14 +14,6 @@ Smiting spiker who always handles off-damage and kills the IAU tendril pair.
 ## Gear and consumables
 
 Use the shared [Smiter gear](/tactics/gear/smiting-monk) and the pcons listed there.
-
-[gear name="Flatbow or Longbow, stats do not matter"]
-[weapon type="Bow" rarity=gold name="Bow of Warding" stat="Piercing dmg: 10-10"]
-[mod effect="Armor +7 (vs Elemental damage)"][/mod]
-[/weapon]
-[/gear]
-
-Use it to pull the Dervish lord.
 
 ## Titles
 
@@ -32,13 +24,11 @@ Use it to pull the Dervish lord.
 
 ## Notes
 
-- **IAU always handles off-damage, including on wide balls.**
+- During 6-0 and on the last wave of 360, **prioritise off-damage on the right**. TK can help with off-damage on the left.
+
+- Use [Mantra of Resolve] to avoid interrupts while dealing off-damage.
 
 - For tendrils, use [Arcane Echo] → [Ray of Judgment] → [Symbol of Wrath] → [You Move Like a Dwarf!] on the back tendril. On the front tendril, have the caller apply [Chaos Storm], then use [Ray of Judgment], followed by [You Move Like a Dwarf!] and repeated [Banish] until it dies. Communicate with MT so they give you enough room with the back spawns on the pull.
-
-- You handle off-damage throughout the run. Use [Mantra of Resolve] to avoid interrupts.
-
-- Pull and wall the last wave of 360. Use [Mantra of Resolve] to spike; Seeder supports you with [Healing Seed].
 
 - On City wall, use one AoE on the first and last Mank and on every Su.
 

@@ -43,6 +43,6 @@ Use the shared [Smiter gear](/tactics/gear/smiting-monk) and the pcons listed th
 
 - To kill your claw at the rift, or the MLK tendril if MLK is late, cast your enchantments with an enchanting weapon and maximise [Balthazar's Aura] on yourself. Also auto-attack with the anniversary hammer or a staff.
 
-- Cast [Healing Seed] on IAU for the last wave of 360, when IAU is pulling. Account for its cast time.
+- Cast [Healing Seed] on IAU during the last wave of 360. Account for its cast time.
 
 - For the first wave of 360 in Veil, place [Edge of Extinction] under [Quickening Zephyr] at Jadoth, then go with MLK and MT. Place another [Edge of Extinction] at the Dervish lord gates.

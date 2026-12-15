@@ -34,6 +34,8 @@ Utilisez-le pour pull le lord élémentaliste.
 
 - **Sur les balls larges, TK gère les dégâts derrière et à gauche.**
 
+- En 6-0 et sur la dernière wave de 360, aidez à l'off-damage à gauche pour qu'IAU puisse se concentrer sur la droite.
+
 - Pour tuer les tendrils, utilisez [Pain Inverter] + [Banish] sur l'un, puis [Ray of Judgment] → [Symbol of Wrath] → [You Move Like a Dwarf!] sur l'autre.
 
 - Au City wall, utilisez une AoE sur le premier et le dernier Mank, ainsi que sur chaque Su.

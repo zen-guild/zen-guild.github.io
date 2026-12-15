@@ -15,7 +15,7 @@ A [regular 6-0](/tactics/4-mesmers-6-0) variant using [Ray of Judgment] Smiting 
 | TT | Trench tank; follows the regular 6-0 route. | [Open role](/tactics/6-0-rojway/tt) |
 | Caller | Mesmer caller who leads the team and controls enemies with [Deep Freeze]. | [Open role](/tactics/6-0-rojway/caller) |
 | TK | **On wide balls, TK handles back and left damage.** Smiter Monk who kills the TK tendril pair. | [Open role](/tactics/6-0-rojway/tk) |
-| IAU | **IAU always handles off-damage, including on wide balls.** Smiting spiker who covers left-side off-damage and the IAU tendril pair. | [Open role](/tactics/6-0-rojway/iau) |
+| IAU | **Off-damage only.** Prioritise the right side during 6-0 and on the last wave of 360. TK can help with off-damage on the left. | [Open role](/tactics/6-0-rojway/iau) |
 | MLK | **On wide balls, MLK handles front and right damage.** Smiting spiker who starts City wall and joins Emo for the Gloom rift cap. | [Open role](/tactics/6-0-rojway/mlk) |
 | UA | Seeder who supports the team with Ebon Battle Standard of Wisdom at key spikes. | [Open role](/tactics/6-0-rojway/ua) |
 | Emo | Bonds the team as in regular 6-0. MLK or Seeder joins Emo for the Gloom rift cap. | [Open role](/tactics/6-0-rojway/emo) |
