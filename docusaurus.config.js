@@ -74,9 +74,8 @@ const config = {
             respectPrefersColorScheme: false,
         },
         navbar: {
-            title: 'Zen',
             logo: {
-                alt: '',
+                alt: 'Zen',
                 src: 'img/zen-nav.webp',
                 width: 42,
                 height: 42,

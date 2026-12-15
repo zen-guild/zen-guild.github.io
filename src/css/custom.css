@@ -61,13 +61,6 @@ body,
     margin-right: 0.45rem;
 }
 
-.navbar__title {
-    color: var(--zen-ivory);
-    font-family: var(--zen-font-display);
-    font-size: 1.65rem;
-    line-height: 1;
-}
-
 .footer {
     border-top: 1px solid var(--zen-border);
     background: var(--zen-obsidian);
