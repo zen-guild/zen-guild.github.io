@@ -1,4 +1,4 @@
-import React, { useEffect } from 'react';
+import React from 'react';
 import Link from '@docusaurus/Link';
 import Translate, { translate } from '@docusaurus/Translate';
 import Layout from '@theme/Layout';
@@ -7,15 +7,6 @@ import LinkIcon from '@site/static/img/link.svg';
 import styles from './index.module.css';
 
 function Home() {
-    useEffect(() => {
-        document.documentElement.classList.add('home-page');
-        document.body.classList.add('home-page');
-        return () => {
-            document.documentElement.classList.remove('home-page');
-            document.body.classList.remove('home-page');
-        };
-    }, []);
-
     const advancedItems = [
         '6-0 Mezway',
         '5 Mez City Split',
@@ -35,7 +26,7 @@ function Home() {
         {
             title: translate({ id: 'home.resource.zenDiscord.title', message: 'Zen Discord' }),
             description: translate({ id: 'home.resource.zenDiscord.description', message: 'Guild runs and Zen community.' }),
-            href: 'https://discord.gg/EZm8W3t5AZ',
+            href: 'https://discord.gg/AdFFsgdkbm',
             label: translate({ id: 'home.resource.zenDiscord.cta', message: 'Join Zen' }),
             icon: <DiscordIcon />,
         },
@@ -64,35 +55,30 @@ function Home() {
             })}
         >
             <main className={styles.home}>
-                <img className={styles.margoLeft} src="/img/margo-left-2.png" alt="" aria-hidden="true" loading="eager" fetchPriority="high" />
-                <img className={styles.margoRight} src="/img/margo-right-2.png" alt="" aria-hidden="true" loading="eager" fetchPriority="high" />
                 <section className={styles.hero}>
-                    <p className={styles.kicker}>
-                        <Translate id="home.hero.kicker">Welcome to</Translate>
-                    </p>
-                    <span className={`zen-wordmark ${styles.heroLogo}`}>Zen</span>
-                    <h1>
-                        <Translate id="home.hero.title">DoA speed clear tactics</Translate>
-                    </h1>
-                    <p>
-                        <Translate id="home.hero.tagline">Welcome ! We share here resources to get you started in your DoA speed clear journey.</Translate>
-                    </p>
-                    <span className={styles.prompt}>
-                        <Translate id="home.hero.prompt">Choose your path</Translate>
-                    </span>
+                    <div className={styles.heroCopy}>
+                        <p className={styles.kicker}>Anguish Management</p>
+                        <h1>
+                            <Translate id="home.hero.title">DoA speed clear tactics</Translate>
+                        </h1>
+                        <p className={styles.intro}>
+                            <Translate id="home.hero.intro">Guild Wars builds, routes, and teaching resources for the Domain of Anguish.</Translate>
+                        </p>
+                    </div>
+                    <div className={styles.heroArt} aria-hidden="true">
+                        <img className={styles.crest} src="/img/zen-crest.webp" alt="" width="700" height="700" fetchPriority="high" />
+                    </div>
                 </section>
 
                 <section className={styles.pathGrid} aria-label={translate({ id: 'home.paths.aria', message: 'Main paths' })}>
                     <Link className={`${styles.pathCard} ${styles.pathCardAdvanced}`} to="/tactics/4-mesmers-6-0">
+                        <img className={styles.pathArt} src="/img/zen-demon.webp" alt="" width="820" height="612" />
                         <span className={styles.pathBadge}>
                             <Translate id="home.advanced.badge">Advanced tactics</Translate>
                         </span>
                         <h2>
                             <Translate id="home.advanced.title">Zen Guild</Translate>
                         </h2>
-                        <p className={styles.pathSubtitle}>
-                            <Translate id="home.advanced.subtitle">Optimization and performance</Translate>
-                        </p>
                         <p>
                             <Translate id="home.advanced.description">Advanced tactics and optimizations for practical, efficient guild runs.</Translate>
                         </p>
@@ -107,15 +93,13 @@ function Home() {
                     </Link>
 
                     <Link className={`${styles.pathCard} ${styles.pathCardTeach}`} to="/tactics/start-here">
+                        <img className={styles.pathArt} src="/img/zen-warrior.webp" alt="" width="720" height="558" />
                         <span className={styles.pathBadge}>
                             <Translate id="home.teach.badge">Beginner-friendly</Translate>
                         </span>
                         <h2>
                             <Translate id="home.teach.title">Teaching</Translate>
                         </h2>
-                        <p className={styles.pathSubtitle}>
-                            <Translate id="home.teach.subtitle">Learn and progress</Translate>
-                        </p>
                         <p>
                             <Translate id="home.teach.description">Beginner-friendly explanations, 3-3 roles, fundamentals, and role progression.</Translate>
                         </p>

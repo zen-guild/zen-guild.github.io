@@ -350,6 +350,9 @@
   "home.reference.records.description": {
     "message": "Forum des records et soumissions de runs"
   },
+  "home.hero.intro": {
+    "message": "Builds, routes et ressources pour apprendre le Domaine de l’Angoisse dans Guild Wars."
+  },
   "home.hero.title": {
     "message": "Tactiques speed clear DoA"
   },

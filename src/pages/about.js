@@ -6,9 +6,9 @@ import styles from './about.module.css';
 const leaders = ['Cute Mila'];
 const officers = ['Karen Jay', 'Tear', 'Panda Goes Slayer', 'Sephiria Mesmerize', 'Kunvie Zhan', 'Tinetine'];
 
-function MemberList({ title, members }) {
+function MemberList({ title, members, className }) {
     return (
-        <section className={styles.rosterGroup}>
+        <section className={`${styles.rosterGroup} ${className}`}>
             <h2>{title}</h2>
             <ul>
                 {members.map((member) => (
@@ -31,7 +31,7 @@ export default function About() {
             <main className={styles.page}>
                 <section className={styles.hero}>
                     <div className={styles.copy}>
-                        <p className={styles.eyebrow}>Zen</p>
+                        <p className={styles.eyebrow}>Anguish Management</p>
                         <h1>
                             <Translate id="about.title">About the guild</Translate>
                         </h1>
@@ -70,14 +70,14 @@ export default function About() {
                             </div>
                         </div>
                     </div>
-                    <div className={styles.wordmarkFrame} aria-hidden="true">
-                        <span className="zen-wordmark">Zen</span>
+                    <div className={styles.mascotFrame} aria-hidden="true">
+                        <img src="/img/zen-mallyx.webp" alt="" width="587" height="680" />
                     </div>
                 </section>
 
                 <section className={styles.roster} aria-label={translate({ id: 'about.roster.aria', message: 'Guild roster' })}>
-                    <MemberList title={translate({ id: 'about.leaders', message: 'Leaders' })} members={leaders} />
-                    <MemberList title={translate({ id: 'about.officers', message: 'Officers' })} members={officers} />
+                    <MemberList className={styles.leaders} title={translate({ id: 'about.leaders', message: 'Leaders' })} members={leaders} />
+                    <MemberList className={styles.officers} title={translate({ id: 'about.officers', message: 'Officers' })} members={officers} />
                 </section>
             </main>
         </Layout>

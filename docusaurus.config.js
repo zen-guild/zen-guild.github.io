@@ -26,17 +26,6 @@ const config = {
             },
         },
     },
-    headTags: [
-        {
-            tagName: 'link',
-            attributes: {
-                rel: 'preload',
-                href: '/img/margo.png',
-                as: 'image',
-                fetchpriority: 'high',
-            },
-        },
-    ],
     onBrokenLinks: 'warn',
     onBrokenMarkdownLinks: 'warn',
     favicon: 'img/zen-icon.png',
@@ -86,6 +75,12 @@ const config = {
         },
         navbar: {
             title: 'Zen',
+            logo: {
+                alt: '',
+                src: 'img/zen-nav.webp',
+                width: 42,
+                height: 42,
+            },
             items: [
                 {
                     type: 'search',
@@ -102,7 +97,7 @@ const config = {
                     position: 'right',
                 },
                 {
-                    href: 'https://discord.gg/EZm8W3t5AZ',
+                    href: 'https://discord.gg/AdFFsgdkbm',
                     label: 'Discord',
                     position: 'right',
                 },
